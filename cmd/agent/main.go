@@ -15,9 +15,9 @@ import (
 	"k8s.io/client-go/rest"
 	"k8s.io/client-go/restmapper"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent"
-	gojaruntime "github.com/openshift-eng/kubernetes-integration-testing/internal/agent/goja"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent/kube"
+	"github.com/openshift-eng/kit/internal/agent"
+	gojaruntime "github.com/openshift-eng/kit/internal/agent/goja"
+	"github.com/openshift-eng/kit/internal/agent/kube"
 )
 
 func main() {

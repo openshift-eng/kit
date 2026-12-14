@@ -6,7 +6,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	collcel "github.com/openshift-eng/kubernetes-integration-testing/internal/collection/cel"
+	collcel "github.com/openshift-eng/kit/internal/collection/cel"
 )
 
 func evalMergeExpr(t *testing.T, expr string) map[string]interface{} {

@@ -7,8 +7,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/controller"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/controller/common"
+	"github.com/openshift-eng/kit/internal/controller"
+	"github.com/openshift-eng/kit/internal/controller/common"
 )
 
 func main() {

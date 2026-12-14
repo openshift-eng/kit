@@ -15,8 +15,8 @@ import (
 
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/collection"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/collection"
 )
 
 func runnablePackage(name string, files map[string]string, entrypoint string) collection.ScriptPackageContent {

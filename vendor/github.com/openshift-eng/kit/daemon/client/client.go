@@ -23,8 +23,8 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/status"
 
-	pb "github.com/openshift-eng/kubernetes-integration-testing/daemon/grpc"
-	"github.com/openshift-eng/kubernetes-integration-testing/daemon/state"
+	pb "github.com/openshift-eng/kit/daemon/grpc"
+	"github.com/openshift-eng/kit/daemon/state"
 )
 
 // Client talks to the kit daemon, starting it if it is not already

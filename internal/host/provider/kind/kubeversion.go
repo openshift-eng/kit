@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/kube"
+	"github.com/openshift-eng/kit/internal/kube"
 )
 
 // resolveKubeVersion returns the exact kindest/node version to run for

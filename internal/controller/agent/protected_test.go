@@ -7,8 +7,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	agentctl "github.com/openshift-eng/kubernetes-integration-testing/internal/controller/agent"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	agentctl "github.com/openshift-eng/kit/internal/controller/agent"
 
 	corev1 "k8s.io/api/core/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"

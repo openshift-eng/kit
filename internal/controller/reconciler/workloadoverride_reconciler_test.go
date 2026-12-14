@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/controller/reconciler"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/workload/override"
+	"github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/controller/reconciler"
+	"github.com/openshift-eng/kit/internal/workload/override"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

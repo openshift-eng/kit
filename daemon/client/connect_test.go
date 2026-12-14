@@ -13,8 +13,8 @@ import (
 	"github.com/stretchr/testify/require"
 	"google.golang.org/grpc"
 
-	pb "github.com/openshift-eng/kubernetes-integration-testing/daemon/grpc"
-	"github.com/openshift-eng/kubernetes-integration-testing/daemon/state"
+	pb "github.com/openshift-eng/kit/daemon/grpc"
+	"github.com/openshift-eng/kit/daemon/state"
 )
 
 // stubDaemon is a minimal daemon serving the RPCs Connect probes with.

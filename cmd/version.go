@@ -3,7 +3,7 @@ package cmd
 import (
 	"fmt"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/pkg/version"
+	"github.com/openshift-eng/kit/pkg/version"
 	"github.com/spf13/cobra"
 )
 

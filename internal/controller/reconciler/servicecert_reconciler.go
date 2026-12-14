@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"log/slog"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/cert"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/cert"
 
 	corev1 "k8s.io/api/core/v1"
 	apierrors "k8s.io/apimachinery/pkg/api/errors"

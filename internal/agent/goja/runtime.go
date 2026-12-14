@@ -9,7 +9,7 @@ import (
 
 	"github.com/dop251/goja"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent"
+	"github.com/openshift-eng/kit/internal/agent"
 )
 
 // ctxHolder holds the active context for kube operations and ctx.sleep().

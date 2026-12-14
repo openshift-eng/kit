@@ -3,9 +3,9 @@ package kube_test
 import (
 	"testing"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent/kube"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/collection"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/agent/kube"
+	"github.com/openshift-eng/kit/internal/collection"
 	"github.com/stretchr/testify/assert"
 	"k8s.io/apimachinery/pkg/runtime/schema"
 )

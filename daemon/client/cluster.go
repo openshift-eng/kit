@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	pb "github.com/openshift-eng/kubernetes-integration-testing/daemon/grpc"
+	pb "github.com/openshift-eng/kit/daemon/grpc"
 )
 
 // Cluster describes a cluster created by Create.

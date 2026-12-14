@@ -16,8 +16,8 @@ import (
 	k8stesting "k8s.io/client-go/dynamic/fake"
 	clienttesting "k8s.io/client-go/testing"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent/kube"
+	"github.com/openshift-eng/kit/internal/agent"
+	"github.com/openshift-eng/kit/internal/agent/kube"
 )
 
 func kubeScheme() *runtime.Scheme {

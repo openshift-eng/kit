@@ -7,7 +7,7 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/controller/reconciler"
+	"github.com/openshift-eng/kit/internal/controller/reconciler"
 )
 
 func TestInstallOrdersByTierThenFilename(t *testing.T) {

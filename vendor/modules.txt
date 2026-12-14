@@ -219,15 +219,15 @@ github.com/opencontainers/go-digest
 ## explicit; go 1.18
 github.com/opencontainers/image-spec/specs-go
 github.com/opencontainers/image-spec/specs-go/v1
-# github.com/openshift-eng/kubernetes-integration-testing/api v0.0.0-00010101000000-000000000000 => ./api
+# github.com/openshift-eng/kit/api v0.0.0-00010101000000-000000000000 => ./api
 ## explicit; go 1.26.0
-github.com/openshift-eng/kubernetes-integration-testing/api/manifests
-github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1
-# github.com/openshift-eng/kubernetes-integration-testing/daemon v0.0.0-00010101000000-000000000000 => ./daemon
+github.com/openshift-eng/kit/api/manifests
+github.com/openshift-eng/kit/api/v1alpha1
+# github.com/openshift-eng/kit/daemon v0.0.0-00010101000000-000000000000 => ./daemon
 ## explicit; go 1.26.0
-github.com/openshift-eng/kubernetes-integration-testing/daemon/client
-github.com/openshift-eng/kubernetes-integration-testing/daemon/grpc
-github.com/openshift-eng/kubernetes-integration-testing/daemon/state
+github.com/openshift-eng/kit/daemon/client
+github.com/openshift-eng/kit/daemon/grpc
+github.com/openshift-eng/kit/daemon/state
 # github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2
 ## explicit
 github.com/pmezard/go-difflib/difflib
@@ -1112,5 +1112,5 @@ sigs.k8s.io/structured-merge-diff/v6/value
 # sigs.k8s.io/yaml v1.6.0
 ## explicit; go 1.22
 sigs.k8s.io/yaml
-# github.com/openshift-eng/kubernetes-integration-testing/api => ./api
-# github.com/openshift-eng/kubernetes-integration-testing/daemon => ./daemon
+# github.com/openshift-eng/kit/api => ./api
+# github.com/openshift-eng/kit/daemon => ./daemon

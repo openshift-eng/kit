@@ -5,7 +5,7 @@ IMAGE="${IMAGE:-quay.io/openshift-eng-kit/kit:latest}"
 RELEASE_TAG="${RELEASE_TAG:-latest}"
 PLATFORMS="${PLATFORMS:-linux/amd64 linux/arm64 darwin/amd64 darwin/arm64}"
 DRY_RUN="${DRY_RUN:-false}"
-REPO="${GITHUB_REPOSITORY:-openshift-eng/kubernetes-integration-testing}"
+REPO="${GITHUB_REPOSITORY:-openshift-eng/kit}"
 
 for cmd in skopeo jq gh go git; do
     if ! command -v "$cmd" >/dev/null 2>&1; then

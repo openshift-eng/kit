@@ -10,9 +10,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/cert"
-	agentctl "github.com/openshift-eng/kubernetes-integration-testing/internal/controller/agent"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/kube"
+	"github.com/openshift-eng/kit/internal/cert"
+	agentctl "github.com/openshift-eng/kit/internal/controller/agent"
+	"github.com/openshift-eng/kit/internal/kube"
 
 	admissionregistrationv1 "k8s.io/api/admissionregistration/v1"
 	apierrors "k8s.io/apimachinery/pkg/api/errors"

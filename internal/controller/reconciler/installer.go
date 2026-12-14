@@ -8,8 +8,8 @@ import (
 	"log/slog"
 	"sort"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/dynutil"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/kube"
+	"github.com/openshift-eng/kit/internal/dynutil"
+	"github.com/openshift-eng/kit/internal/kube"
 
 	apiextensionsv1 "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"
 	apierrors "k8s.io/apimachinery/pkg/api/errors"

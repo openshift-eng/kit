@@ -13,14 +13,14 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/cert"
+	"github.com/openshift-eng/kit/internal/cert"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/collection"
-	collcel "github.com/openshift-eng/kubernetes-integration-testing/internal/collection/cel"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/dynutil"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/kube"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/release"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/collection"
+	collcel "github.com/openshift-eng/kit/internal/collection/cel"
+	"github.com/openshift-eng/kit/internal/dynutil"
+	"github.com/openshift-eng/kit/internal/kube"
+	"github.com/openshift-eng/kit/internal/release"
 
 	apiextensionsv1 "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"
 	apierrors "k8s.io/apimachinery/pkg/api/errors"

@@ -11,7 +11,7 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	pb "github.com/openshift-eng/kubernetes-integration-testing/daemon/grpc"
+	pb "github.com/openshift-eng/kit/daemon/grpc"
 )
 
 // fakeDaemon is a pb.DaemonClient that records calls and returns canned

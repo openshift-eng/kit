@@ -6,7 +6,7 @@ import (
 	"sync"
 
 	"github.com/google/go-containerregistry/pkg/authn"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/image"
+	"github.com/openshift-eng/kit/internal/image"
 )
 
 type PullSecret struct {

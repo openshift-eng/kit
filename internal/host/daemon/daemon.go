@@ -12,13 +12,13 @@ import (
 
 	"google.golang.org/grpc"
 
-	pb "github.com/openshift-eng/kubernetes-integration-testing/daemon/grpc"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/cluster"
-	"github.com/openshift-eng/kubernetes-integration-testing/daemon/state"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/imageref"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/store"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/podman"
-	"github.com/openshift-eng/kubernetes-integration-testing/pkg/version"
+	pb "github.com/openshift-eng/kit/daemon/grpc"
+	"github.com/openshift-eng/kit/daemon/state"
+	"github.com/openshift-eng/kit/internal/host/cluster"
+	"github.com/openshift-eng/kit/internal/host/imageref"
+	"github.com/openshift-eng/kit/internal/host/store"
+	"github.com/openshift-eng/kit/internal/podman"
+	"github.com/openshift-eng/kit/pkg/version"
 )
 
 type ProviderFactory func(ctx context.Context, log *slog.Logger) cluster.Provider

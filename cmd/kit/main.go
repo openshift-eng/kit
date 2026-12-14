@@ -1,6 +1,6 @@
 package main
 
-import "github.com/openshift-eng/kubernetes-integration-testing/cmd"
+import "github.com/openshift-eng/kit/cmd"
 
 func main() {
 	cmd.Execute()

@@ -16,7 +16,7 @@ import (
 	"k8s.io/apimachinery/pkg/watch"
 	clienttesting "k8s.io/client-go/testing"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent"
+	"github.com/openshift-eng/kit/internal/agent"
 )
 
 func TestWatchOneShotNoRegression(t *testing.T) {

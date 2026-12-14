@@ -1,6 +1,6 @@
 // The kit custom resource types and the CRD manifests generated from
 // them, for consumers that author kit CRs with Go types.
-module github.com/openshift-eng/kubernetes-integration-testing/api
+module github.com/openshift-eng/kit/api
 
 go 1.26.0
 
@@ -13,8 +13,8 @@ require (
 // Not dependencies: the CR types are consumed next to the client, not
 // through it. Fail loudly on an accidental import.
 replace (
-	github.com/openshift-eng/kubernetes-integration-testing => ./FORBIDDEN_DEPENDENCY
-	github.com/openshift-eng/kubernetes-integration-testing/daemon => ./FORBIDDEN_DEPENDENCY
+	github.com/openshift-eng/kit => ./FORBIDDEN_DEPENDENCY
+	github.com/openshift-eng/kit/daemon => ./FORBIDDEN_DEPENDENCY
 )
 
 require (

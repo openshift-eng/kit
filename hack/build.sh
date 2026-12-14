@@ -2,7 +2,7 @@
 set -ex
 
 export GOTOOLCHAIN="${GOTOOLCHAIN:-auto}"
-GO_PKG="github.com/openshift-eng/kubernetes-integration-testing"
+GO_PKG="github.com/openshift-eng/kit"
 MODE="${MODE:-release}"
 
 GIT_COMMIT="${SOURCE_GIT_COMMIT:-$(git rev-parse --verify 'HEAD^{commit}')}"

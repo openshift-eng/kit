@@ -14,10 +14,10 @@ import (
 	"k8s.io/apimachinery/pkg/types"
 	dynamicfake "k8s.io/client-go/dynamic/fake"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent/kube"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/collection"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/agent"
+	"github.com/openshift-eng/kit/internal/agent/kube"
+	"github.com/openshift-eng/kit/internal/collection"
 )
 
 type mockHost struct {

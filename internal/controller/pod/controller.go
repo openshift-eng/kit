@@ -6,8 +6,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/kube"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/workload/override"
+	"github.com/openshift-eng/kit/internal/kube"
+	"github.com/openshift-eng/kit/internal/workload/override"
 
 	corev1 "k8s.io/api/core/v1"
 	apierrors "k8s.io/apimachinery/pkg/api/errors"

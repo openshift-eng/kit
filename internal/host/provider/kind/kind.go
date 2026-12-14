@@ -15,11 +15,11 @@ import (
 
 	"github.com/spf13/afero"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/cluster"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/imageref"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/store"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/pullsecret"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/host/cluster"
+	"github.com/openshift-eng/kit/internal/host/imageref"
+	"github.com/openshift-eng/kit/internal/host/store"
+	"github.com/openshift-eng/kit/internal/pullsecret"
 	"sigs.k8s.io/yaml"
 )
 

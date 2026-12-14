@@ -7,7 +7,7 @@ import (
 	"sync"
 
 	"github.com/distribution/reference"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/podman"
+	"github.com/openshift-eng/kit/internal/podman"
 )
 
 type Requested struct {

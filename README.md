@@ -130,18 +130,18 @@ kubectl logs -n openshift-machine-config-operator <pod-name>
 ### Using kit from Go
 
 The CLI is a thin wrapper over the public client package,
-`github.com/openshift-eng/kubernetes-integration-testing/daemon/client`.
+`github.com/openshift-eng/kit/daemon/client`.
 Add it with:
 
 ```bash
-go get github.com/openshift-eng/kubernetes-integration-testing/daemon/client@main
+go get github.com/openshift-eng/kit/daemon/client@main
 ```
 
 It connects to the daemon (starting it if needed) and offers the same
 operations:
 
 ```go
-import "github.com/openshift-eng/kubernetes-integration-testing/daemon/client"
+import "github.com/openshift-eng/kit/daemon/client"
 
 c, err := client.Connect(ctx)
 if err != nil {
@@ -195,8 +195,8 @@ would need release tags to resolve it. As it stands they can fetch
 straight from a branch, which matches how kit is shipped:
 
 ```bash
-go get github.com/openshift-eng/kubernetes-integration-testing/daemon/client@main
-go get github.com/openshift-eng/kubernetes-integration-testing/api@main
+go get github.com/openshift-eng/kit/daemon/client@main
+go get github.com/openshift-eng/kit/api@main
 ```
 
 The root module is wired to the other two with local `replace`

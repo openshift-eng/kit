@@ -13,8 +13,8 @@ import (
 	"github.com/spf13/afero"
 	"k8s.io/apimachinery/pkg/types"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent/bundle"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent/download"
+	"github.com/openshift-eng/kit/internal/agent/bundle"
+	"github.com/openshift-eng/kit/internal/agent/download"
 )
 
 type RuntimeFactory func(name string) (Runtime, error)
