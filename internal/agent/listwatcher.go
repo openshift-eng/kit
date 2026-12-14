@@ -11,7 +11,7 @@ import (
 	"k8s.io/apimachinery/pkg/runtime/schema"
 	"k8s.io/apimachinery/pkg/watch"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/kube"
+	"github.com/openshift-eng/kit/internal/kube"
 )
 
 // ListWatcher implements watch.Interface with list-then-watch semantics

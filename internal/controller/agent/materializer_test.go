@@ -13,11 +13,11 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent/bundle"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/collection"
-	agentctl "github.com/openshift-eng/kubernetes-integration-testing/internal/controller/agent"
-	agentrbac "github.com/openshift-eng/kubernetes-integration-testing/internal/controller/agent/rbac"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/agent/bundle"
+	"github.com/openshift-eng/kit/internal/collection"
+	agentctl "github.com/openshift-eng/kit/internal/controller/agent"
+	agentrbac "github.com/openshift-eng/kit/internal/controller/agent/rbac"
 
 	corev1 "k8s.io/api/core/v1"
 	rbacv1 "k8s.io/api/rbac/v1"

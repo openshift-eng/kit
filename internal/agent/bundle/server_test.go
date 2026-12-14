@@ -14,7 +14,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/collection"
+	"github.com/openshift-eng/kit/internal/collection"
 )
 
 func testServer(t *testing.T) (*Server, *BundleStore) {

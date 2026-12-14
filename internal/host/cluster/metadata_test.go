@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/store"
+	"github.com/openshift-eng/kit/internal/host/store"
 )
 
 func memStore(t *testing.T) (store.Store, afero.Fs) {

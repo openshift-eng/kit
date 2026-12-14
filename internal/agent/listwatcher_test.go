@@ -19,7 +19,7 @@ import (
 	"k8s.io/apimachinery/pkg/types"
 	"k8s.io/apimachinery/pkg/watch"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/collection"
+	"github.com/openshift-eng/kit/internal/collection"
 )
 
 var discardLog = slog.New(slog.NewTextHandler(io.Discard, nil))

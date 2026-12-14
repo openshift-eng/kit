@@ -3,7 +3,7 @@ package kube
 import (
 	"fmt"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/collection"
+	"github.com/openshift-eng/kit/internal/collection"
 	"k8s.io/apimachinery/pkg/runtime/schema"
 )
 

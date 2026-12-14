@@ -9,7 +9,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/daemon/client"
+	"github.com/openshift-eng/kit/daemon/client"
 )
 
 var follow bool

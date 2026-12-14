@@ -692,7 +692,7 @@ const file_daemon_grpc_kit_proto_rawDesc = "" +
 	"\x0eDestroyCluster\x12\x1a.kit.DestroyClusterRequest\x1a\x1b.kit.DestroyClusterResponse\x12C\n" +
 	"\fListClusters\x12\x18.kit.ListClustersRequest\x1a\x19.kit.ListClustersResponse\x12[\n" +
 	"\x14GetClusterKubeConfig\x12 .kit.GetClusterKubeConfigRequest\x1a!.kit.GetClusterKubeConfigResponse\x127\n" +
-	"\bShutdown\x12\x14.kit.ShutdownRequest\x1a\x15.kit.ShutdownResponseBEZCgithub.com/openshift-eng/kubernetes-integration-testing/daemon/grpcb\x06proto3"
+	"\bShutdown\x12\x14.kit.ShutdownRequest\x1a\x15.kit.ShutdownResponseB*Z(github.com/openshift-eng/kit/daemon/grpcb\x06proto3"
 
 var (
 	file_daemon_grpc_kit_proto_rawDescOnce sync.Once

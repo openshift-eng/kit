@@ -19,8 +19,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/agent/bundle"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/collection"
+	"github.com/openshift-eng/kit/internal/agent/bundle"
+	"github.com/openshift-eng/kit/internal/collection"
 	"k8s.io/apimachinery/pkg/util/wait"
 )
 

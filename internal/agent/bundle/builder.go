@@ -13,7 +13,7 @@ import (
 
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/collection"
+	"github.com/openshift-eng/kit/internal/collection"
 )
 
 type Manifest struct {

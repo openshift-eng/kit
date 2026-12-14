@@ -7,9 +7,9 @@ import (
 	"log/slog"
 	"net/http"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	agentctl "github.com/openshift-eng/kubernetes-integration-testing/internal/controller/agent"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/workload/override"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	agentctl "github.com/openshift-eng/kit/internal/controller/agent"
+	"github.com/openshift-eng/kit/internal/workload/override"
 
 	corev1 "k8s.io/api/core/v1"
 	"sigs.k8s.io/controller-runtime/pkg/client"

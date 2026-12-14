@@ -6,9 +6,9 @@ import (
 	"log/slog"
 	"time"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/dynutil"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/release"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/dynutil"
+	"github.com/openshift-eng/kit/internal/release"
 
 	"k8s.io/apimachinery/pkg/api/meta"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"

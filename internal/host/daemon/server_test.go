@@ -6,8 +6,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	pb "github.com/openshift-eng/kubernetes-integration-testing/daemon/grpc"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	pb "github.com/openshift-eng/kit/daemon/grpc"
 )
 
 func TestKitClusterFromSpec(t *testing.T) {

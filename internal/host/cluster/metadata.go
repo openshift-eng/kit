@@ -7,7 +7,7 @@ import (
 
 	"github.com/spf13/afero"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/store"
+	"github.com/openshift-eng/kit/internal/host/store"
 )
 
 const metadataFile = "cluster.json"

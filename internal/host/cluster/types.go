@@ -3,9 +3,9 @@ package cluster
 import (
 	"context"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/imageref"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/pullsecret"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/host/imageref"
+	"github.com/openshift-eng/kit/internal/pullsecret"
 )
 
 type ControllerConfig struct {

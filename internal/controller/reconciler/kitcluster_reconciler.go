@@ -6,10 +6,10 @@ import (
 	"log/slog"
 	"time"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/cert"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/controller/common"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/release"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/cert"
+	"github.com/openshift-eng/kit/internal/controller/common"
+	"github.com/openshift-eng/kit/internal/release"
 
 	apierrors "k8s.io/apimachinery/pkg/api/errors"
 	"k8s.io/apimachinery/pkg/api/meta"

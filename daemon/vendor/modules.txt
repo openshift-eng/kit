@@ -132,5 +132,5 @@ google.golang.org/protobuf/runtime/protoimpl
 google.golang.org/protobuf/types/known/anypb
 google.golang.org/protobuf/types/known/durationpb
 google.golang.org/protobuf/types/known/timestamppb
-# github.com/openshift-eng/kubernetes-integration-testing => ./FORBIDDEN_DEPENDENCY
-# github.com/openshift-eng/kubernetes-integration-testing/api => ./FORBIDDEN_DEPENDENCY
+# github.com/openshift-eng/kit => ./FORBIDDEN_DEPENDENCY
+# github.com/openshift-eng/kit/api => ./FORBIDDEN_DEPENDENCY

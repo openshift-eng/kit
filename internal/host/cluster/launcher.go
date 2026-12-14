@@ -9,10 +9,10 @@ import (
 	"os"
 	"time"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/imageref"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/kube"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/podman"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/naming"
+	"github.com/openshift-eng/kit/internal/host/imageref"
+	"github.com/openshift-eng/kit/internal/kube"
+	"github.com/openshift-eng/kit/internal/podman"
+	"github.com/openshift-eng/kit/internal/naming"
 )
 
 type PodmanControllerLauncher struct {

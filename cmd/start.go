@@ -12,14 +12,14 @@ import (
 	"github.com/spf13/afero"
 	"github.com/spf13/cobra"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/cluster"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/daemon"
-	"github.com/openshift-eng/kubernetes-integration-testing/daemon/state"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/provider/kind"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/provider/kwok"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/store"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/podman"
-	"github.com/openshift-eng/kubernetes-integration-testing/daemon/client"
+	"github.com/openshift-eng/kit/daemon/client"
+	"github.com/openshift-eng/kit/daemon/state"
+	"github.com/openshift-eng/kit/internal/host/cluster"
+	"github.com/openshift-eng/kit/internal/host/daemon"
+	"github.com/openshift-eng/kit/internal/host/provider/kind"
+	"github.com/openshift-eng/kit/internal/host/provider/kwok"
+	"github.com/openshift-eng/kit/internal/host/store"
+	"github.com/openshift-eng/kit/internal/podman"
 )
 
 var foreground bool

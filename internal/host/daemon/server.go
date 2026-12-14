@@ -10,11 +10,11 @@ import (
 
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	pb "github.com/openshift-eng/kubernetes-integration-testing/daemon/grpc"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/host/cluster"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/kube"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/naming"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	pb "github.com/openshift-eng/kit/daemon/grpc"
+	"github.com/openshift-eng/kit/internal/host/cluster"
+	"github.com/openshift-eng/kit/internal/kube"
+	"github.com/openshift-eng/kit/internal/naming"
 )
 
 type server struct {

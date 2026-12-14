@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/release"
+	"github.com/openshift-eng/kit/internal/release"
 
 	"golang.org/x/sync/errgroup"
 

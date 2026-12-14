@@ -18,9 +18,9 @@ import (
 	"k8s.io/client-go/restmapper"
 	"sigs.k8s.io/yaml"
 
-	v1alpha1 "github.com/openshift-eng/kubernetes-integration-testing/api/v1alpha1"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/dynutil"
-	"github.com/openshift-eng/kubernetes-integration-testing/internal/kube"
+	v1alpha1 "github.com/openshift-eng/kit/api/v1alpha1"
+	"github.com/openshift-eng/kit/internal/dynutil"
+	"github.com/openshift-eng/kit/internal/kube"
 )
 
 const (

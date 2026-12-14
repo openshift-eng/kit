@@ -1,6 +1,6 @@
 // The kit daemon's public surface: the gRPC API it serves, the state
 // layout that locates a running instance, and the client that drives it.
-module github.com/openshift-eng/kubernetes-integration-testing/daemon
+module github.com/openshift-eng/kit/daemon
 
 go 1.26.0
 
@@ -22,6 +22,6 @@ require (
 // the root module the daemon itself. Fail loudly on an accidental
 // import instead of shipping it to consumers.
 replace (
-	github.com/openshift-eng/kubernetes-integration-testing => ./FORBIDDEN_DEPENDENCY
-	github.com/openshift-eng/kubernetes-integration-testing/api => ./FORBIDDEN_DEPENDENCY
+	github.com/openshift-eng/kit => ./FORBIDDEN_DEPENDENCY
+	github.com/openshift-eng/kit/api => ./FORBIDDEN_DEPENDENCY
 )

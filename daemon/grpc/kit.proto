@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package kit;
 
-option go_package = "github.com/openshift-eng/kubernetes-integration-testing/daemon/grpc";
+option go_package = "github.com/openshift-eng/kit/daemon/grpc";
 
 service Daemon {
   rpc CreateCluster(CreateClusterRequest) returns (CreateClusterResponse);

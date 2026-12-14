@@ -1,4 +1,4 @@
-module github.com/openshift-eng/kubernetes-integration-testing
+module github.com/openshift-eng/kit
 
 go 1.26.0
 
@@ -12,8 +12,8 @@ tool (
 // consumes the root module, so the placeholder versions these replaces
 // produce never reach anyone.
 replace (
-	github.com/openshift-eng/kubernetes-integration-testing/api => ./api
-	github.com/openshift-eng/kubernetes-integration-testing/daemon => ./daemon
+	github.com/openshift-eng/kit/api => ./api
+	github.com/openshift-eng/kit/daemon => ./daemon
 )
 
 require (
@@ -23,8 +23,8 @@ require (
 	github.com/go-logr/logr v1.4.3
 	github.com/google/cel-go v0.29.2
 	github.com/google/go-containerregistry v0.22.1
-	github.com/openshift-eng/kubernetes-integration-testing/api v0.0.0-00010101000000-000000000000
-	github.com/openshift-eng/kubernetes-integration-testing/daemon v0.0.0-00010101000000-000000000000
+	github.com/openshift-eng/kit/api v0.0.0-00010101000000-000000000000
+	github.com/openshift-eng/kit/daemon v0.0.0-00010101000000-000000000000
 	github.com/spf13/afero v1.15.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
